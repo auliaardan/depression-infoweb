@@ -1,270 +1,268 @@
 <!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/html">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="Depresi=, PHQ-9, Depression, MomaBobaStudio, Psikolog">
-    <meta name="author" content="Aulia Rahman Ardan, Muhamad Alifian Remifta, Elizabeth Divina">
-    <title>All About Depression</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
-          integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
-            crossorigin="anonymous"></script>
-    <link href="https://fonts.googleapis.com/css?family=Baloo+2:400,800&display=swap" rel="stylesheet">
-    <script type="text/javascript" src="brain.js"></script>
-    <link rel="stylesheet" href="stylesheet.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All About Depression: kenali depresi dan cek gejalamu</title>
+<meta name="description" content="Kenali gejala depresi, isi kuesioner skrining PHQ-9 secara anonim, dan temukan layanan bantuan kesehatan jiwa di Indonesia.">
+<meta name="keywords" content="depresi, PHQ-9, kesehatan jiwa, skrining depresi, depression, psikolog, psikiater">
+<meta name="author" content="Aulia Rahman Ardan, Muhammad Alifian RP, Elizabeth Divina">
+<meta name="theme-color" content="#8fbcf0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="All About Depression">
+<meta property="og:description" content="Kenali gejala depresi, isi skrining PHQ-9 secara anonim, dan temukan bantuan.">
+<meta property="og:url" content="https://auliaardan.github.io/depression-infoweb/">
+<meta property="og:image" content="https://auliaardan.github.io/depression-infoweb/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/baloo-2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stylesheet.css">
+<script src="brain.js" defer></script>
 </head>
 <body>
-<header class="flx blue-circle-parent">
-    <div class="left-header">
-        <img src="leftHeader.png" height="300px">
-    </div>
-    <div class="center-header flx-col">
-        <div class="speech-box">
-            <p><span style="font-size: 20px;"><b>Halo!</b></span><br>Bagaimana kabarmu hari ini?<br></p>
-        </div>
-        <div class="yuk">
-            <p><i>Yuk bersama tingkatkan pengetahuan<br>kita mengenai <b>Depresi!</b></i></p>
-        </div>
-    </div>
-    <div class="right-header">
-        <img class="fkui" src="fkui.jpg">
-        <div class="credits-mhs mt-auto">
-            <p><b>MPK Psikiatri<br>Fakultas Kedokteran<br>Universitas Indonesia</b><br>Pembimbing: Prof. Dr. dr. Tjhin
-                Wiguna,
-                Sp.KJ(K)<br>Muhammad Alifian RP, Aulia R. Ardan, Elizabeth Divina</p>
-        </div>
-    </div>
-</header>
-<div id="contentSection">
-    <div class="flx blue-circle-parent">
-        <div class="sad-alif-img">
-            <img class="img-prettier" src="sad-alif.png" width=100%>
-        </div>
-        <div class="flx-col first-content">
-            <div class="bubble bubble-bottom-left"><h1><b>Sudahkah aku tahu dengan benar apa itu depresi?</b></h1>
-            </div>
-            <div class="fonter">
-                <p><b>Depresi</b> adalah gangguan suasana hati atau kerap disebut mood, yang ditandai dengan perasaan
-                    sedih mendalam dan kehilangan minat terhadap hal-hal yang sebelumnya disukai. Depresi juga dapat
-                    diikuti dengan gangguan nafsu makan dan gangguan tidur. Umumnya, dinyatakan mengalami
-                    depresi bila gejala-gejala tersebut muncul selama 2 minggu.
-            </div>
-        </div>
-    </div>
-    <div class="flx blue-circle-parent second-content">
-        <div class="flx-col fonter">
-            <img src="yuk-ingat.png" class="yuk-inget">
-            <ul>
-                <li>Depresi dapat terjadi pada siapapun tanpa pandang bulu, tetapi studi menyatakan bahwa depresi lebih
-                    banyak mempengaruhi wanita daripada lelaki.
-                </li>
-                <li>WHO menyatakan bahwa 5% orang dewasa di dunia mengalami depresi.</li>
-            </ul>
-        </div>
-        <img class='img-prettier headache' src="pusying.png">
-    </div>
-</div>
-<div class="questionnaire">
-    <div class="flx-col">
-        <img class="q-sign-img" src="q-sign.png">
-        <div class="q-desc">
-            <p>Kalian dapat mengisi kuesioner di bawah ini untuk mengetahui apakah kalian memiliki gejala depresi.
-                Isilah setiap item dari 0 (sama sekali tidak ada) hingga 3 (terjadi hampir setiap hari). Lalu klik “Cek
-                Hasil” dan total skor kalian akan terlihat berikut hal-hal yang dapat dilakukan berdasarkan skor
-                tersebut!<br>
-                Ingat, kalian tidak sendiri dalam menghadapi ini.
-            </p>
-        </div>
-    </div>
-    <div id="form-wrapper">
-        <div class="phq-9-legend">
-            <h3><b>Dalam 2 minggu terakhir, seberapa sering Anda terganggu oleh masalah-masalah berikut?</b></h3>
-        </div>
-        <form>
-            <h1 class="form-title">Kurang berminat atau bergairah dalam melakukan apapun</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q1" id="option1" value="0" checked>
-                <label for="option1" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q1" id="option2" value="1">
-                <label for="option2" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q1" id="option3" value="2">
-                <label for="option3" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q1" id="option4" value="3">
-                <label for="option4" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Merasa murung, sedih, atau putus asa</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q2" id="option1b" value="0" checked>
-                <label for="option1b" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q2" id="option2b" value="1">
-                <label for="option2b" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q2" id="option3b" value="2">
-                <label for="option3b" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q2" id="option4b" value="3">
-                <label for="option4b" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Sulit tidur/mudah terbangun, atau terlalu banyak tidur</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q3" id="option1c" value="0" checked>
-                <label for="option1c" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q3" id="option2c" value="1">
-                <label for="option2c" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q3" id="option3c" value="2">
-                <label for="option3c" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q3" id="option4c" value="3">
-                <label for="option4c" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Merasa lelah atau kurang bertenaga</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q4" id="option1d" value="0" checked>
-                <label for="option1d" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q4" id="option2d" value="1">
-                <label for="option2d" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q4" id="option3d" value="2">
-                <label for="option3d" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q4" id="option4d" value="3">
-                <label for="option4d" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Kurang nafsu makan atau terlalu banyak makan</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q5" id="option1e" value="0" checked>
-                <label for="option1e" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q5" id="option2e" value="1">
-                <label for="option2e" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q5" id="option3e" value="2">
-                <label for="option3e" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q5" id="option4e" value="3">
-                <label for="option4e" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Kurang percaya diri — atau merasa bahwa Anda adalah orang yang gagal atau telah
-                mengecewakan diri sendiri atau
-                keluarga</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q6" id="option1f" value="0" checked>
-                <label for="option1f" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q6" id="option2f" value="1">
-                <label for="option2f" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q6" id="option3f" value="2">
-                <label for="option3f" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q6" id="option4f" value="3">
-                <label for="option4f" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Sulit berkonsentrasi pada sesuatu, misalnya membaca koran atau menonton televisi</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q7" id="option1g" value="0" checked>
-                <label for="option1g" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q7" id="option2g" value="1">
-                <label for="option2g" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q7" id="option3g" value="2">
-                <label for="option3g" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q7" id="option4g" value="3">
-                <label for="option4g" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Bergerak atau berbicara sangat lambat sehingga orang lain memperhatikannya. Atau
-                sebaliknya; merasa resah atau
-                gelisah sehingga Anda lebih sering bergerak dari biasanya</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q8" id="option1h" value="0" checked>
-                <label for="option1h" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q8" id="option2h" value="1">
-                <label for="option2h" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q8" id="option3h" value="2">
-                <label for="option3h" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q8" id="option4h" value="3">
-                <label for="option4h" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-            <h1 class="form-title">Merasa lebih baik mati atau ingin melukai diri sendiri dengan cara apapun</h1>
-            <div class="debt-amount-slider">
-                <input type="radio" class="btn-check" name="q9" id="option1i" value="0" checked>
-                <label for="option1i" data-debt-amount="Tidak Pernah"></label>
-                <input type="radio" class="btn-check" name="q9" id="option2i" value="1">
-                <label for="option2i" data-debt-amount="Beberapa hari"></label>
-                <input type="radio" class="btn-check" name="q9" id="option3i" value="2">
-                <label for="option3i" data-debt-amount=">Separuh waktu"></label>
-                <input type="radio" class="btn-check" name="q9" id="option4i" value="3">
-                <label for="option4i" data-debt-amount="Hampir setiap hari"></label>
-                <div class="debt-amount-pos"></div>
-            </div>
-            <div class="border-bot"></div>
-        </form>
-        <div class="buttons-container">
-            <button class="button-arounder" type="submit" onclick="displayRadioValue()">
-                Cek Hasil
-            </button>
-        </div>
-    </div>
-</div>
-<div class="bot-color">
-    <div id="resultSection" class="col-md-6" style="margin: 0 auto">
-        <div id="score" class="h-100 p-5 rounded-3 text-bg-light" style="text-align: center">
-            <p id="score-result">Hasil Akan Keluar Disini</p>
-        </div>
-    </div>
-    <div class="flx">
-        <div class="flx-col layanan-container">
-            <img src="alif-hug-sad.png" class="alif-hug-img">
-            <div class="layanan-content">
-                <h3><u>Layanan Kesehatan Jiwa</u></h3>
-                Kalian dapat menghubungi Call Center RSCM <a href="tel:1500135">1500135</a> atau WA <a href="tel:082112577929">082112577929</a> (bit.ly/WACenterKencana) bila
-                memiliki kegawatdaruratan. Personil rumah sakit akan mengarahkan kalian menemui spesialis kejiwaan.
-            </div>
-            <div class="referensi">
-                <p>Referensi:
-                    <br>1. Direktorat Jenderal Pelayanan Medik. Pedoman penggolongan diagnosis gangguan jiwa di
-                    Indonesia
-                    III (PPDGJ III). 3rd ed. 1993. Jakarta: Departemen Kesehatan RI.
-                    <br>2. Pusat Perhimpunan Dokter Spesialis Kedokteran Jiwa Indonesia. Pedoman nasional pelayanan
-                    kedokteran jiwa. 2012.
-                    <br>3. Elvira SD, Hadisukanto G. Buku ajar psikiatri. 3rd ed. 2018. Jakarta: Badan Penerbit FKUI.
-                    <br>4. American psychiatric association. Diagnostic and statistical manual of mental disorders
-                    (DSM-5).
-                    5th ed. 2013. Washington DC: American Psychiatric Publishing.
-                    <br>5. Kroenke, K., Spitzer, R. L., & Williams, J. B. The PHQ-9. 2001. Journal of General Internal
-                    Medicine. 16(9), 606–613. https://doi.org/10.1046/j.1525-1497.2001.016009606.x
-                    <br>6. Levis, B., Benedetti, A., & Thombs, B. D. Accuracy of patient health questionnaire-9 (PHQ-9)
-                    for
-                    screening to detect major depression: Individual participant data meta-analysis. 2019. BMJ, l1476.
-                    https://doi.org/10.1136/bmj.l1476</p>
-            </div>
-        </div>
-        <div class="flx-col layanan-container">
-            <img class="hotline" src="hotline.png">
-            <div class="hotline-container">
-                <p><b>HOTLINE BUNUH DIRI INDONESIA</b></p>
-                <p><u>Konseling psikologi SEJIWA untuk pertolongan</u><br>pertama bunuh diri → 119 (ekstensi 8)</p>
-                <p><u>LISA Suicide Prevention Hotline</u></p>
-                Bahasa Indonesia: <a href="tel:+62 811 3855 472">+62 811 3855 472</a>
-                <br>Bahasa Inggris: <a href="tel:+62 811 3815 472">+62 811 3815 472</a>
-            </div>
-            <img class="alif-reka-img" src="alif-reka-sad.png">
-        </div>
-    </div>
-</div>
+<a class="skip" href="#isi">Langsung ke isi</a>
 
-<footer class="">
-    <footer class="py-3 my-4">
-        <p class="text-center text-muted">@
-            2023 MPK Psikiatri Rotasi 4 Kelompok C
-        </p>
-    </footer>
+<header class="top">
+  <a class="brand" href="#awal"><img src="images/icon.svg" alt="" width="34" height="34">All About Depression</a>
+  <nav aria-label="Bagian halaman">
+    <a href="#depresi">Apa itu depresi</a>
+    <a href="#gejala">Gejala</a>
+    <a href="#skrining">Skrining</a>
+    <a href="#napas">Latihan napas</a>
+    <a href="#proyek">Tentang</a>
+  </nav>
+  <a class="btn sos" href="#bantuan">Butuh bantuan</a>
+</header>
+
+<main id="isi">
+
+<section class="hero" id="awal">
+  <div class="sky" aria-hidden="true">
+    <svg class="puff p1" viewBox="0 0 300 110"><circle cx="52" cy="72" r="34"/><circle cx="110" cy="48" r="46"/><circle cx="176" cy="56" r="38"/><circle cx="238" cy="74" r="32"/><rect x="18" y="66" width="252" height="40" rx="20"/></svg>
+    <svg class="puff p2" viewBox="0 0 300 110"><circle cx="60" cy="78" r="28"/><circle cx="112" cy="66" r="38"/><circle cx="178" cy="48" r="46"/><circle cx="244" cy="76" r="30"/><rect x="32" y="66" width="242" height="40" rx="20"/></svg>
+    <svg class="puff p3" viewBox="0 0 300 110"><circle cx="52" cy="72" r="34"/><circle cx="110" cy="48" r="46"/><circle cx="176" cy="56" r="38"/><circle cx="238" cy="74" r="32"/><rect x="18" y="66" width="252" height="40" rx="20"/></svg>
+    <svg class="hills" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#79a9e6" d="M0 150C180 60 330 70 520 150s360 90 540 0 280-90 380-40v210H0z"/>
+      <path fill="#5b8fd4" d="M0 230c200-90 380-70 600-10s420 40 840-70v170H0z"/>
+      <path fill="#fff" d="M0 300c260-50 520-20 760-30s460-60 680-20v70H0z"/>
+    </svg>
+  </div>
+  <div class="wrap hero-in">
+    <div class="hello">
+      <h1>Halo! Bagaimana kabarmu hari ini?</h1>
+      <p class="lead">Kalau belakangan ini terasa berat, kamu tidak sendirian. Yuk, bersama tingkatkan pengetahuan kita mengenai depresi.</p>
+      <div class="acts">
+        <a class="btn main" href="#skrining">Cek gejalamu</a>
+        <a class="btn line" href="#depresi">Kenali depresi dulu</a>
+      </div>
+    </div>
+    <div class="who">
+      <div class="gloom" aria-hidden="true"><img src="images/cloud.webp" alt="" width="420" height="330"></div>
+      <img class="sit" src="images/sitting.webp" alt="Ilustrasi seseorang duduk memeluk lutut dengan awan mendung di atas kepalanya" width="733" height="1006" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="depresi">
+  <div class="wrap two">
+    <div>
+      <h2>Sudahkah aku tahu dengan benar apa itu depresi?</h2>
+      <p><strong>Depresi</strong> adalah gangguan suasana hati, atau kerap disebut <em>mood</em>, yang ditandai dengan perasaan sedih mendalam dan kehilangan minat terhadap hal-hal yang sebelumnya disukai. Depresi juga dapat diikuti gangguan nafsu makan dan gangguan tidur.</p>
+      <p>Umumnya, seseorang dinyatakan mengalami depresi bila gejala-gejala tersebut muncul hampir setiap hari selama sedikitnya <mark>2 minggu</mark>.</p>
+    </div>
+    <img class="pic" src="images/overwhelmed.webp" alt="Ilustrasi seseorang memegang kepala di depan laptop dan buku" width="428" height="370" loading="lazy">
+  </div>
+  <div class="wrap">
+    <table>
+      <caption>Bedanya dengan sedih biasa</caption>
+      <thead><tr><td></td><th scope="col">Sedih</th><th scope="col">Depresi</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Lamanya</th><td>Datang dan pergi, membaik seiring waktu</td><td>Hampir sepanjang hari, 2 minggu atau lebih</td></tr>
+        <tr><th scope="row">Minat</th><td>Masih bisa menikmati hal yang disukai</td><td>Hal yang disukai pun terasa hambar</td></tr>
+        <tr><th scope="row">Keseharian</th><td>Umumnya tetap bisa berjalan</td><td>Tidur, makan, kerja, atau belajar terganggu</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band facts" id="angka">
+  <div class="wrap">
+    <h2>Siapa pun bisa mengalaminya</h2>
+    <div class="nums">
+      <div class="big">
+        <p class="n">332 juta</p>
+        <p>orang di dunia hidup dengan depresi, atau sekitar 5,7% orang dewasa.<sup><a href="#ref-7" aria-label="Referensi 7">7</a></sup></p>
+      </div>
+      <div>
+        <h3>Perempuan sekitar 1,5 kali lebih banyak</h3>
+        <dl class="bars">
+          <div><dt>Perempuan</dt><dd><i style="width:100%"></i><b>6,9%</b></dd></div>
+          <div><dt>Laki-laki</dt><dd><i style="width:66.7%"></i><b>4,6%</b></dd></div>
+        </dl>
+        <p class="note">Persentase orang dewasa dengan depresi di dunia.<sup><a href="#ref-7" aria-label="Referensi 7">7</a></sup></p>
+      </div>
+      <div>
+        <h3>Di Indonesia, hanya 1 dari 10 anak muda dengan depresi mencari pengobatan</h3>
+        <svg class="ten" viewBox="0 0 400 74" role="img" aria-label="Sepuluh sosok, satu di antaranya diwarnai">
+          <defs><g id="orang"><circle cx="17" cy="14" r="11"/><path d="M1 74V46a16 16 0 0 1 32 0v28z"/></g></defs>
+          <use href="#orang" class="on"/><use href="#orang" x="40.6"/><use href="#orang" x="81.2"/><use href="#orang" x="121.8"/><use href="#orang" x="162.4"/><use href="#orang" x="203"/><use href="#orang" x="243.6"/><use href="#orang" x="284.2"/><use href="#orang" x="324.8"/><use href="#orang" x="365.4"/>
+        </svg>
+        <p class="note">10,4% pada usia 15–24 tahun, kelompok usia dengan prevalensi depresi tertinggi (2%).<sup><a href="#ref-8" aria-label="Referensi 8">8</a></sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="gejala">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Sembilan gejala yang perlu dikenali</h2>
+      <p>Dokter umumnya mempertimbangkan depresi bila ada lima gejala atau lebih dalam 2 minggu yang sama dan mengganggu keseharian. Sedikitnya satu di antaranya adalah <mark>gejala utama</mark>.<sup><a href="#ref-4" aria-label="Referensi 4">4</a></sup></p>
+    </div>
+    <div class="signs">
+      <div>
+        <h3>Perasaan</h3>
+        <ul>
+          <li><mark>Sedih, hampa, atau putus asa hampir sepanjang hari</mark></li>
+          <li><mark>Kehilangan minat atau kesenangan</mark></li>
+          <li>Merasa tidak berharga atau bersalah berlebihan</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tubuh</h3>
+        <ul>
+          <li>Sulit tidur atau terlalu banyak tidur</li>
+          <li>Nafsu makan atau berat badan berubah</li>
+          <li>Lelah dan kurang bertenaga</li>
+          <li>Gerak melambat, atau justru gelisah</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Pikiran</h3>
+        <ul>
+          <li>Sulit berkonsentrasi atau mengambil keputusan</li>
+          <li>Pikiran berulang tentang kematian atau melukai diri</li>
+        </ul>
+        <p class="urgent">Bila pikiran ini muncul, jangan menunggu. <a href="#bantuan">Hubungi bantuan sekarang</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band deep" id="skrining">
+  <div class="wrap quiz">
+    <div class="side">
+      <h2>Kuesioner PHQ-9</h2>
+      <p>Sembilan pertanyaan singkat untuk mengetahui apakah kamu memiliki gejala depresi. Pilih jawaban yang paling sesuai dengan keadaanmu, lalu lihat skor beserta hal-hal yang dapat dilakukan.</p>
+      <p>Jawabanmu hanya diproses di perangkat ini. Tidak ada yang disimpan atau dikirim.</p>
+      <p class="note">PHQ-9 adalah alat skrining, bukan diagnosis. Hanya tenaga kesehatan yang dapat menegakkan diagnosis.</p>
+    </div>
+    <div class="card" id="quiz">
+      <noscript><p>Kuesioner ini memerlukan JavaScript. Bila kamu membutuhkan bantuan, lihat <a href="#bantuan">layanan bantuan</a> di bawah.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="band breathe" id="napas">
+  <div class="wrap two">
+    <div>
+      <h2>Ambil jeda sebentar, yuk</h2>
+      <p>Terapi relaksasi dapat dilakukan sendiri di rumah. Tarik napas lewat hidung selama 4 detik, lalu embuskan perlahan selama 6 detik.</p>
+      <p>Ikuti matahari: ia membesar saat kamu menarik napas dan mengecil saat kamu mengembuskannya.</p>
+      <button class="btn main" id="breath" type="button">Mulai latihan 1 menit</button>
+    </div>
+    <div class="sunbox">
+      <div class="sun" id="sun"><span class="halo"></span><span class="halo h2"></span><span class="disc"></span><p id="cue" aria-live="polite">Siap?</p></div>
+    </div>
+  </div>
+  <svg class="edge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbb98f" d="M0 70c240-70 480-60 760-10s460 40 680-30v90H0z"/><path fill="#fff" d="M0 100c300-50 560-30 800-10s420 10 640-20v50H0z"/></svg>
+</section>
+
+<section class="band" id="teman">
+  <div class="wrap two flip">
+    <img class="pic" src="images/friend.webp" alt="Ilustrasi seseorang menyentuh bahu temannya yang sedang bersedih" width="1100" height="885" loading="lazy">
+    <div>
+      <h2>Kalau temanmu yang mengalaminya</h2>
+      <dl class="steps">
+        <dt>Dengarkan tanpa menghakimi</dt>
+        <dd>Tidak perlu langsung memberi solusi. “Aku di sini, ceritakan saja” sudah berarti.</dd>
+        <dt>Berani bertanya langsung</dt>
+        <dd>Menanyakan pikiran bunuh diri tidak menanamkan ide itu. Pertanyaanmu justru membuka ruang untuk bercerita.</dd>
+        <dt>Temani mencari bantuan</dt>
+        <dd>Tawarkan untuk membuat janji atau mengantar ke psikolog, psikiater, atau puskesmas.</dd>
+        <dt>Jangan tinggalkan sendirian saat darurat</dt>
+        <dd>Jauhkan benda berbahaya dan segera hubungi layanan bantuan.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band help" id="bantuan">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Kamu tidak harus menghadapinya sendiri</h2>
+      <p>Bila kamu merasa ingin melukai diri atau berada dalam bahaya, hubungi salah satu layanan ini sekarang, atau datang ke IGD terdekat.</p>
+    </div>
+    <div class="lines">
+      <a class="first" href="tel:119">
+        <span>Healing119, Kementerian Kesehatan</span>
+        <strong>119 <small>lalu tekan 8</small></strong>
+        <span>Dukungan krisis kesehatan jiwa. Gratis, anonim, 24 jam.</span>
+      </a>
+      <a href="tel:112">
+        <span>Darurat umum</span>
+        <strong>112</strong>
+        <span>Bila ada bahaya yang mengancam nyawa.</span>
+      </a>
+      <a href="https://healing119.id" rel="noopener">
+        <span>Lebih nyaman lewat pesan?</span>
+        <strong>healing119.id</strong>
+        <span>Tersambung ke konselor lewat WhatsApp.</span>
+      </a>
+    </div>
+    <dl class="more">
+      <div><dt>Layanan kesehatan jiwa RSCM, Jakarta</dt><dd>Call center <a href="tel:1500135">1500135</a><br>WhatsApp RSCM Kencana <a href="https://wa.me/6282112577929" rel="noopener">0821-1257-7929</a></dd></div>
+      <div><dt>LISA Suicide Prevention Helpline, Bali</dt><dd>Bahasa Indonesia <a href="tel:+628113855472">+62 811 3855 472</a><br>English <a href="tel:+628113815472">+62 811 3815 472</a></dd></div>
+      <div><dt>Bila tidak tersambung</dt><dd>Jam dan nomor layanan dapat berubah. Coba 119 ekstensi 8, atau datang ke puskesmas dan rumah sakit terdekat.</dd></div>
+    </dl>
+  </div>
+  <img class="hug" src="images/together.webp" alt="Ilustrasi empat orang saling berpelukan" width="1300" height="788" loading="lazy">
+</section>
+
+<section class="band about" id="proyek">
+  <div class="wrap two">
+    <div>
+      <h2>Tentang proyek ini</h2>
+      <p>Situs edukasi ini dibuat pada 2023 sebagai bagian dari MPK Psikiatri, Fakultas Kedokteran Universitas Indonesia, oleh Rotasi 4 Kelompok C.</p>
+      <dl class="crew">
+        <div><dt>Tim</dt><dd>Muhammad Alifian RP<br>Aulia R. Ardan<br>Elizabeth Divina</dd></div>
+        <div><dt>Pembimbing</dt><dd>Prof. Dr. dr. Tjhin Wiguna, Sp.KJ(K)</dd></div>
+      </dl>
+      <img class="fkui" src="images/fkui.jpg" alt="Fakultas Kedokteran Universitas Indonesia" width="234" height="95" loading="lazy">
+    </div>
+    <img class="pic" src="images/students.webp" alt="Ilustrasi tiga mahasiswa melambaikan tangan" width="900" height="909" loading="lazy">
+  </div>
+  <div class="wrap">
+    <details id="referensi">
+      <summary>Referensi</summary>
+      <ol>
+        <li id="ref-1">Direktorat Jenderal Pelayanan Medik. Pedoman penggolongan diagnosis gangguan jiwa di Indonesia III (PPDGJ III). 3rd ed. 1993. Jakarta: Departemen Kesehatan RI.</li>
+        <li id="ref-2">Pusat Perhimpunan Dokter Spesialis Kedokteran Jiwa Indonesia. Pedoman nasional pelayanan kedokteran jiwa. 2012.</li>
+        <li id="ref-3">Elvira SD, Hadisukanto G. Buku ajar psikiatri. 3rd ed. 2018. Jakarta: Badan Penerbit FKUI.</li>
+        <li id="ref-4">American Psychiatric Association. Diagnostic and statistical manual of mental disorders (DSM-5). 5th ed. 2013. Washington DC: American Psychiatric Publishing.</li>
+        <li id="ref-5">Kroenke K, Spitzer RL, Williams JB. The PHQ-9. 2001. Journal of General Internal Medicine. 16(9), 606–613. <a href="https://doi.org/10.1046/j.1525-1497.2001.016009606.x">doi.org/10.1046/j.1525-1497.2001.016009606.x</a></li>
+        <li id="ref-6">Levis B, Benedetti A, Thombs BD. Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis. 2019. BMJ, l1476. <a href="https://doi.org/10.1136/bmj.l1476">doi.org/10.1136/bmj.l1476</a></li>
+        <li id="ref-7">World Health Organization. Depressive disorder (depression). Fact sheet, 29 Agustus 2025. <a href="https://www.who.int/news-room/fact-sheets/detail/depression">who.int</a></li>
+        <li id="ref-8">Badan Kebijakan Pembangunan Kesehatan, Kementerian Kesehatan RI. Survei Kesehatan Indonesia 2023: lembar fakta kesehatan jiwa. <a href="https://repository.badankebijakan.kemkes.go.id/5532/1/03%20factsheet%20Keswa_bahasa.pdf">repository.badankebijakan.kemkes.go.id</a></li>
+      </ol>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>© 2023 MPK Psikiatri Rotasi 4 Kelompok C. Diperbarui Desember 2026.</p><p>Informasi di situs ini tidak menggantikan pemeriksaan oleh tenaga kesehatan.</p></div>
 </footer>
 </body>
 </html>
