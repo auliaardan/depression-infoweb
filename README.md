@@ -2,13 +2,13 @@
 
 Situs edukasi tentang depresi: gejala, skrining mandiri PHQ-9, latihan napas, dan layanan bantuan di Indonesia.
 
-**Live:** https://auliaardan.github.io/depression-infoweb/
+**Live:** https://veteran-aquamarine-seal-84.hostingersite.com/ (Hostinger). Mirror: https://auliaardan.github.io/depression-infoweb/
 
 Made in 2023 for the Psychiatry module at the Faculty of Medicine, Universitas Indonesia, and redesigned in 2026.
 
 ## What's inside
 
-- **PHQ-9 screening**, one question at a time, scored in the browser. No answers are stored or sent. Any non-zero answer to question 9 (self-harm) shows crisis support first, whatever the total score.
+- **PHQ-9 screening**, one question at a time, scored in the browser. No answers are stored or sent. Any non-zero answer to question 9 (self-harm) shows crisis support first, whatever the total score. The result page lists every answer, with a copy button for bringing it to a doctor.
 - **Guided breathing**, one minute, in vanilla JS and CSS transforms.
 - **Hero illustration** in two layers, so the storm cloud drifts away as you scroll.
 - Responsive, keyboard friendly, and respects `prefers-reduced-motion`.
@@ -22,6 +22,12 @@ python3 -m http.server
 ```
 
 Then open http://localhost:8000.
+
+## Deploy
+
+Upload `index.html`, `404.html`, `stylesheet.css`, `brain.js`, `.htaccess`, `robots.txt`, `sitemap.xml`, `fonts/` and `images/` to the site's `public_html` on Hostinger. `.htaccess` sets HTTPS, caching, security headers and the 404 page.
+
+When the site moves to its own domain, replace the address above in `index.html`, `robots.txt` and `sitemap.xml`.
 
 ## Before relying on the hotlines
 

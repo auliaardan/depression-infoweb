@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://veteran-aquamarine-seal-84.hostingersite.com/sitemap.xml

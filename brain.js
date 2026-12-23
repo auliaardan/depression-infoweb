@@ -12,6 +12,20 @@ function onScroll() {
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+/* Small-screen menu */
+const head = $('.top'), burger = $('.burger');
+function menu(open) {
+  head.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+}
+burger.hidden = false;
+burger.addEventListener('click', () => menu(!head.classList.contains('open')));
+$('#menu').addEventListener('click', e => e.target.closest('a') && menu(false));
+document.addEventListener('click', e => head.contains(e.target) || menu(false));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && head.classList.contains('open')) { menu(false); burger.focus(); }
+});
+
 /* A footnote link opens the reference list it points into */
 function openRefs() {
   if (!location.hash.startsWith('#ref')) return;
@@ -89,12 +103,28 @@ function showResult() {
         `<li class="${i === at ? 'me' : ''}"${i === at ? ' aria-current="true"' : ''}>${l.range}<br><span>${l.tag}</span></li>`).join('')}</ol>
       <p>${level.text}</p>
       <ul class="do">${todo.map(t => `<li>${t}</li>`).join('')}</ul>
+      <details><summary>Bawa jawabanmu ke dokter atau psikolog</summary>
+        <ol class="mine">${questions.map((q, i) => `<li>${q}<b>${options[answers[i]]} (${answers[i]})</b></li>`).join('')}</ol>
+        <button class="btn line copy" type="button">Salin jawaban</button>
+        <p class="note said" role="status"></p>
+      </details>
       <p class="note">Hasil ini bukan diagnosis. Diskusikan dengan tenaga kesehatan untuk pemeriksaan lebih lanjut.</p><br>
     </div>
     <div class="acts"><a class="btn main" href="#bantuan">Lihat layanan bantuan</a><button class="btn line again" type="button">Ulangi</button></div>`;
   $('#q').focus({ preventScroll: true });
   if (quiz.getBoundingClientRect().top < 70) quiz.scrollIntoView();
 }
+
+function summary() {
+  const score = answers.reduce((a, b) => a + b, 0);
+  const date = new Date().toLocaleDateString('id-ID', { dateStyle: 'long' });
+  return [`Skrining PHQ-9, ${date}`, `Skor: ${score} dari 27 (${levels.find(l => score <= l.max).title})`, '',
+    ...questions.map((q, i) => `${i + 1}. ${q}: ${options[answers[i]]} (${answers[i]})`), '',
+    'Hasil skrining mandiri, bukan diagnosis.'].join('\n');
+}
+const copy = (text, el, done) => navigator.clipboard.writeText(text)
+  .then(() => done, () => 'Belum berhasil disalin. Coba lagi, atau ambil tangkapan layar.')
+  .then(msg => { el.textContent = msg; });
 
 quiz.addEventListener('click', e => {
   if (busy) return;
@@ -105,12 +135,22 @@ quiz.addEventListener('click', e => {
     busy = true; // let the choice register visually before moving on
     setTimeout(() => { busy = false; ++step < questions.length ? showQuestion(true) : showResult(); }, 260);
   } else if (e.target.closest('.back')) { step--; showQuestion(true); }
+  else if (e.target.closest('.copy')) copy(summary(), $('.said', quiz), 'Tersalin. Tempel di catatan atau pesanmu.');
   else if (e.target.closest('.again')) { answers = []; step = 0; showQuestion(true); }
 });
 showQuestion();
 
+/* Share the page, without any answers */
+const share = $('#share');
+share.hidden = false;
+share.addEventListener('click', () => {
+  const url = $('link[rel=canonical]').href;
+  if (navigator.share) navigator.share({ title: document.title, url }).catch(() => {});
+  else copy(url, $('#shared'), 'Tautan tersalin.');
+});
+
 /* Breathing: six rounds of 4 s in, 6 s out */
-const sun = $('#sun'), cue = $('#cue'), breath = $('#breath');
+const sun = $('#sun'), cue = $('#cue'), turn = $('#turn'), breath = $('#breath');
 let timer;
 function breatheTo(size, seconds, text) {
   sun.style.setProperty('--t', seconds + 's');
@@ -120,10 +160,12 @@ function breatheTo(size, seconds, text) {
 function stop(text) {
   clearTimeout(timer); timer = null;
   breatheTo(0.72, 1, text);
+  turn.textContent = '';
   breath.textContent = 'Mulai latihan 1 menit';
 }
 function round(n) {
   if (n === 6) return stop('Bagus!');
+  turn.textContent = `${n + 1} dari 6`;
   breatheTo(1, 4, 'Tarik napas');
   timer = setTimeout(() => {
     breatheTo(0.72, 6, 'Embuskan');

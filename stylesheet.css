@@ -51,6 +51,10 @@ section[id]{scroll-margin-top:0}
 .top nav a:hover{text-decoration:underline}
 .sos{min-height:44px;background:var(--coral);color:#fff;font-size:.98rem;padding-inline:1.2em;white-space:nowrap}.sos:hover{background:#a92c1f}
 
+.burger{display:none;width:44px;height:44px;margin-left:-8px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;place-content:center;gap:8px}
+.burger i{display:block;width:24px;height:3px;border-radius:3px;background:currentColor;transition:transform .2s}
+[aria-expanded=true]>i:first-child{transform:translateY(5.5px) rotate(45deg)}[aria-expanded=true]>i:last-child{transform:translateY(-5.5px) rotate(-45deg)}
+
 /* Hero */
 .hero{position:relative;background:linear-gradient(#8fbcf0,#c5defb 75%);min-height:min(100svh,860px);display:flex;overflow:clip}
 .sky{position:absolute;inset:0}
@@ -132,15 +136,20 @@ thead th:last-child{border-radius:16px 16px 0 0}tbody tr:last-child td:last-chil
 .care b{font:700 1.35rem/1.2 var(--display);display:block;margin-bottom:6px}.care p{margin-bottom:14px}
 .care .btn{background:var(--coral);color:#fff}
 .card .acts{margin-top:auto}
+.card details{margin:0 0 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.card summary{font-size:1.15rem;padding:14px 0}
+.mine{margin:0 0 18px;padding-left:1.5em;font-size:.96rem;line-height:1.4}.mine li{margin-bottom:.6em}.mine b{display:block}
+.said{min-height:1.6em;margin-top:8px}.card .said{margin-bottom:12px}
 
 /* Breathing */
 .breathe{background:linear-gradient(#a9cdf7,#ffe0c4 82%);padding-bottom:clamp(130px,15vw,210px);overflow:clip}
 .edge{position:absolute;inset:auto 0 -1px;width:100%;height:clamp(70px,9vw,130px)}
 .sunbox{display:grid;place-items:center;height:clamp(300px,34vw,420px)}
 .sun{position:relative;width:clamp(230px,27vw,330px);aspect-ratio:1;display:grid;place-items:center;--s:.72}
-.sun span{position:absolute;inset:0;border-radius:50%;transform:scale(var(--s));transition:transform var(--t,1s) ease-in-out}
+.sun>span{position:absolute;inset:0;border-radius:50%;transform:scale(var(--s));transition:transform var(--t,1s) ease-in-out}
 .disc{background:var(--sun)}
 .halo{background:#ffcf8a80;inset:-13%!important}.h2{background:#ffe2b566;inset:-28%!important}
+.sun small{display:block;min-height:1.5em;margin-top:.3em;font:500 1rem/1.5 Figtree,system-ui,sans-serif}
 .sun p{position:relative;margin:0;text-align:center;font:700 1.6rem/1.1 var(--display)}
 
 /* Friend */
@@ -172,7 +181,11 @@ li:target{background:#ffffff80}
 footer{background:var(--deep);color:#fff;font-size:.95rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;padding-block:28px}footer p{margin:0}
 
-@media(max-width:1000px){.top nav{display:none}
+@media(max-width:1080px){
+  .burger:not([hidden]){display:grid}
+  .top nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;padding:4px clamp(18px,4.5vw,60px) 18px;background:#fff;box-shadow:0 18px 24px -18px #0d2f4240}
+  .top.open{background:#fff}.top.open nav{display:flex}
+  .top nav a{padding:13px 0;font-size:1.1rem;border-bottom:1px solid var(--line);border-radius:0}.top nav a:last-child{border:0}
   .nums,.lines{grid-template-columns:1fr 1fr}.big,.first{grid-column:1/-1}
   .quiz{grid-template-columns:1fr}}
 @media(max-width:760px){
@@ -185,7 +198,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 3
   td,th{padding:14px 12px;font-size:.96rem;line-height:1.4}tr>:first-child{width:27%}thead th{font-size:1.2rem}
 }
 @media(max-width:600px){body{font-size:16px}.nums,.lines{grid-template-columns:1fr}
-  .top{padding-inline:16px}.brand{font-size:1.05rem;gap:8px}.sos{padding-inline:1em}
+  .top{padding-inline:16px}.brand{font-size:1.05rem;gap:8px}.sos{padding-inline:.9em;margin-left:-4px}.top{gap:14px}
   .scale{font-size:.8125rem}.scale li:not(.me) span{display:none}.scale .me span{white-space:nowrap}
   .card{border-radius:22px;min-height:560px}.lines strong{margin-block:4px}}
+@media(max-width:400px){.brand{white-space:normal;max-width:7.5em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 404 */
+.lost{min-height:100svh;display:grid;align-items:center;background:linear-gradient(#8fbcf0,#c5defb 75%)}
+.lost main{padding-block:48px}.lost h1{margin-top:20px}
