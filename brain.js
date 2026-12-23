@@ -144,7 +144,7 @@ showQuestion();
 const share = $('#share');
 share.hidden = false;
 share.addEventListener('click', () => {
-  const url = $('link[rel=canonical]').href;
+  const url = location.origin + location.pathname;
   if (navigator.share) navigator.share({ title: document.title, url }).catch(() => {});
   else copy(url, $('#shared'), 'Tautan tersalin.');
 });

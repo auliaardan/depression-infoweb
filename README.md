@@ -27,7 +27,9 @@ Then open http://localhost:8000.
 
 Upload `index.html`, `404.html`, `stylesheet.css`, `brain.js`, `.htaccess`, `robots.txt`, `sitemap.xml`, `fonts/` and `images/` to the site's `public_html` on Hostinger. `.htaccess` sets HTTPS, caching, security headers and the 404 page.
 
-When the site moves to its own domain, replace the address above in `index.html`, `robots.txt` and `sitemap.xml`.
+On free `*.hostingersite.com` addresses Hostinger serves its own `robots.txt`, which blocks Googlebot, so the site only shows up in Google once it has its own domain. That is also why `index.html` has no canonical link yet.
+
+When the site moves to its own domain, add a canonical link and replace the address above in `index.html`, `robots.txt` and `sitemap.xml`.
 
 ## Before relying on the hotlines
 
